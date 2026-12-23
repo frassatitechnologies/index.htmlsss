@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Frassati Technologies builds modern, responsive and professional websites for businesses and startups. Think. Create. Innovate.">
+<title>Frassati Technologies | Think. Create. Innovate.</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f8f9fa;color:#111;line-height:1.6}
+.header{display:flex;justify-content:space-between;align-items:center;padding:16px 5%;background:#fff;position:sticky;top:0;box-shadow:0 2px 10px rgba(0,0,0,.06);z-index:20}
+.logo{font-weight:900;font-size:18px;color:#111;text-decoration:none;cursor:pointer;line-height:1}
+.logo span{color:#0a7a4a;display:block;font-size:11px;letter-spacing:2px}
+.header nav{display:flex;gap:18px}
+.header nav a{text-decoration:none;color:#333;font-weight:600;cursor:pointer}
+.header nav a.active{color:#0a7a4a}
+.nav-button,.btn-primary{background:#0a7a4a;color:#fff;padding:11px 20px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block;border:none;cursor:pointer}
+.btn-secondary{border:2px solid #111;color:#111;padding:11px 20px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block;margin-left:10px;cursor:pointer}
+.menu-btn{display:none;font-size:26px;background:none;border:none;cursor:pointer}
+.section{padding:60px 5%;max-width:1100px;margin:auto}
+.eyebrow{color:#0a7a4a;font-weight:bold;letter-spacing:2px;font-size:12px;margin-bottom:12px}
+h1{font-size:48px;line-height:1.1} h2{font-size:34px;line-height:1.2;margin-bottom:15px}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;padding:60px 5%;max-width:1200px;margin:auto;align-items:center}
+.hero-text{margin:18px 0 25px;color:#444;max-width:520px}
+.hero-note{margin-top:25px;font-weight:bold;letter-spacing:1px}
+.hero-note span{background:#111;color:#fff;padding:6px 10px;border-radius:50%;margin-right:8px}
+.visual-card{background:#0a7a4a;color:#fff;border-radius:20px;padding:25px;min-height:340px;display:flex;flex-direction:column;justify-content:space-between}
+.visual-top,.visual-bottom{display:flex;justify-content:space-between;font-size:12px;letter-spacing:1px}
+.visual-circle{width:70px;height:70px;background:#ffd23f;border-radius:50%;margin-bottom:20px}
+.visual-main h2{font-size:38px}
+.service-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:25px}
+.service-card,.price-card,.work-card,.testi-card,.faq-card{background:#fff;padding:25px;border-radius:14px;box-shadow:0 4px 15px rgba(0,0,0,.05)}
+.service-card span,.price-card span{color:#0a7a4a;font-weight:900;font-size:20px}
+.service-card h3,.price-card h3{margin:10px 0 8px}
+.price-card{border:2px solid #0a7a4a;text-align:center}
+.price-card .price{font-size:32px;font-weight:900;color:#0a7a4a;margin:10px 0}
+.text-link{color:#0a7a4a;font-weight:bold;text-decoration:none;display:inline-block;margin-top:18px;cursor:pointer}
+.cta{background:#111;color:#fff;text-align:center;border-radius:20px}
+.cta .btn-primary{margin-top:20px}
+.footer{background:#111;color:#fff;text-align:center;padding:40px 5%}
+.footer-links{margin:15px 0}
+.footer-links a{color:#fff;margin:0 10px;text-decoration:none;cursor:pointer}
+input,textarea{width:100%;padding:13px;margin:8px 0;border:1px solid #ddd;border-radius:10px}
+.page{display:none} .page.active{display:block}
+.badge{background:#ffd23f;color:#111;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:bold}
+@media(max-width:800px){.hero{grid-template-columns:1fr} h1{font-size:34px} .menu-btn{display:block} .header nav{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;padding:20px 5%;box-shadow:0 10px 20px rgba(0,0,0,.1)} .header nav.open{display:flex} .nav-button{display:none} .btn-secondary{margin-left:0;margin-top:10px}}
+</style>
+</head>
+<body>
+
+<header class="header">
+  <a class="logo" onclick="showPage('home')">FRASSATI<span>TECHNOLOGIES</span></a>
+  <button class="menu-btn" onclick="toggleMenu()">☰</button>
+  <nav id="mainNav">
+    <a onclick="showPage('home')" id="link-home" class="active">Home</a>
+    <a onclick="showPage('about')" id="link-about">About</a>
+    <a onclick="showPage('services')" id="link-services">Services</a>
+    <a onclick="showPage('contact')" id="link-contact">Contact</a>
+  </nav>
+  <a href="https://wa.me/2348165419557" class="nav-button">Let's Talk</a>
+</header>
+
+<!-- PAGE 1: HOME -->
+<div id="home" class="page active">
+  <section class="hero">
+    <div><p class="eyebrow">WELCOME TO FRASSATI TECHNOLOGIES</p>
+      <h1>We Build Websites That Move Your <span style="color:#0a7a4a">Business Forward.</span></h1>
+      <p class="hero-text">We help businesses, startups and growing brands establish a strong online presence through modern, professional and responsive website solutions.</p>
+      <div><a href="https://wa.me/2348165419557" class="btn-primary">Start a Project ↗</a><a onclick="showPage('services')" class="btn-secondary">Explore Services</a></div>
+      <div class="hero-note"><span>01</span> THINK. CREATE. INNOVATE.</div>
+    </div>
+    <div><div class="visual-card"><div class="visual-top"><span>FRASSATI / DIGITAL</span><span>01 — 04</span></div><div class="visual-main"><div class="visual-circle"></div><p>YOUR BUSINESS.</p><h2>YOUR DIGITAL<br>FUTURE.</h2><span>Built with purpose.</span></div><div class="visual-bottom"><span>WEB DEVELOPMENT</span><span>EST. 2026</span></div></div></div>
+  </section>
+
+  <section class="section"><p class="eyebrow">WHO WE ARE</p><h2>Helping Businesses Build Their Place in the Digital World.</h2><p>Frassati Technologies is a web development company for small businesses, startups and growing brands. Every business deserves a quality online presence.</p><a onclick="showPage('about')" class="text-link">Discover Our Story →</a></section>
+
+  <section class="section"><p class="eyebrow">WHAT WE DO</p><h2>Our Core Services</h2><div class="service-grid">
+    <article class="service-card"><span>01</span><h3>Business Websites</h3><p>Professional websites that help businesses establish credibility online.</p></article>
+    <article class="service-card"><span>02</span><h3>E-commerce Websites</h3><p>Online stores designed to showcase products and support online sales.</p></article>
+    <article class="service-card"><span>03</span><h3>Landing Pages</h3><p>Focused web pages for products, services and business campaigns.</p></article>
+    <article class="service-card"><span>04</span><h3>Website Redesign</h3><p>Improve your existing website's appearance, structure and usability.</p></article>
+  </div></section>
+
+  <!-- NEW: PRICING -->
+  <section class="section"><p class="eyebrow">PRICING</p><h2>Simple, Honest Pricing</h2><p>Pay once. No hidden charges. You fit pay small small.</p><div class="service-grid">
+    <article class="price-card"><span>STARTER</span><h3>Landing Page</h3><div class="price">₦50,000</div><p>1 Page • Mobile Friendly<br>WhatsApp Button • 3-5 Days Delivery</p><br><a onclick="showPage('contact')" class="btn-primary">Choose Starter</a></article>
+    <article class="price-card"><span class="badge">MOST POPULAR</span><h3>Business Website</h3><div class="price">₦120,000</div><p>4 Pages • Professional Design<br>Contact Form • SEO Basic • 5-7 Days</p><br><a onclick="showPage('contact')" class="btn-primary">Choose Business</a></article>
+    <article class="price-card"><span>PREMIUM</span><h3>E-commerce / Online Store</h3><div class="price">₦250,000</div><p>Online Store • Payment • Products<br>Admin Dashboard • 7-14 Days</p><br><a onclick="showPage('contact')" class="btn-primary">Choose Premium</a></article>
+  </div></section>
+
+  <!-- NEW: PORTFOLIO -->
+  <section class="section"><p class="eyebrow">OUR WORK</p><h2>Recent Projects</h2><div class="service-grid">
+    <article class="work-card"><h3>💊 Pharmacy Website</h3><p>Modern website for a pharmacy in Calabar — with stock info and WhatsApp ordering.</p></article>
+    <article class="work-card"><h3>🍔 Restaurant Website</h3><p>Menu, online ordering and location map for a local restaurant.</p></article>
+    <article class="work-card"><h3>🛍️ Fashion Store</h3><p>E-commerce store with product gallery and payment.</p></article>
+  </div></section>
+
+  <!-- NEW: TESTIMONIALS -->
+  <section class="section"><p class="eyebrow">TESTIMONIALS</p><h2>What Our Clients Say</h2><div class="service-grid">
+    <article class="testi-card"><p>"Frassati built my business website in 5 days. Customers now trust my business more. Very professional."</p><p><b>— Mrs. Ada, Pharmacy Owner, Calabar</b></p></article>
+    <article class="testi-card"><p>"My sales increased after my online store launched. The website is fast and easy to use on phone."</p><p><b>— Emmanuel, Fashion Store Owner</b></p></article>
+  </div></section>
+
+  <section class="cta section"><p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let's Build Something Meaningful Together.</h2><p>Your next business opportunity could begin with a professional website.</p><a onclick="showPage('contact')" class="btn-primary">Work With Us ↗</a></section>
+</div>
+
+<!-- PAGE 2: ABOUT -->
+<div id="about" class="page">
+  <section class="section"><p class="eyebrow">ABOUT US</p><h2>We Are Frassati Technologies.</h2><p style="max-width:700px;margin-top:15px">We help small businesses, startups and growing brands in Nigeria have a strong, credible online presence.<br><br><b>Mission:</b> To help every business have a strong online presence.<br><b>Vision:</b> A digital future where no good business is invisible online.<br><b>Values:</b> Think. Create. Innovate.</p><h2 style="margin-top:40px">Why Choose Us?</h2><p>✔ Modern & responsive design<br>✔ Fast loading & mobile friendly<br>✔ Professional look that builds trust<br>✔ Affordable for small businesses</p><a onclick="showPage('contact')" class="btn-primary" style="margin-top:20px">Work With Us ↗</a></section>
+</div>
+
+<!-- PAGE 3: SERVICES -->
+<div id="services" class="page">
+  <section class="section"><p class="eyebrow">WHAT WE DO</p><h2>Our Services</h2><div class="service-grid">
+  <article class="service-card"><span>01</span><h3>Business Websites</h3><p>Professional websites that help businesses establish credibility online. From ₦120,000</p></article>
+  <article class="service-card"><span>02</span><h3>E-commerce Websites</h3><p>Online stores designed to showcase products and support online sales. From ₦250,000</p></article>
+  <article class="service-card"><span>03</span><h3>Landing Pages</h3><p>Focused web pages for products, services and business campaigns. From ₦50,000
